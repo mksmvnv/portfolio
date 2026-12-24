@@ -3,88 +3,185 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfolio</title>
-    <link rel="stylesheet" href="css/style.css" />
+    <title>Maksim Ivanov, Python Backend Developer</title>
+    <meta
+      name="description"
+      content="Maksim Ivanov, Python Backend Developer. Asynchronous microservices, API integrations, and distributed systems."
+    />
+    <link rel="canonical" href="https://mksmvnv.ru/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Maksim Ivanov, Python Backend Developer" />
+    <meta
+      property="og:description"
+      content="Maksim Ivanov, Python Backend Developer. Asynchronous microservices, API integrations, and distributed systems."
+    />
+    <meta property="og:url" content="https://mksmvnv.ru/" />
+    <meta property="og:image" content="https://mksmvnv.ru/assets/profile/avatar.jpg" />
+    <link rel="preload" href="assets/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/jetbrains-mono-cyrillic.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/style.css?v=20261224" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Maksim Ivanov",
+        "jobTitle": "Python Backend Developer",
+        "url": "https://mksmvnv.ru/",
+        "email": "mksmvnv@icloud.com",
+        "image": "https://mksmvnv.ru/assets/profile/avatar.jpg",
+        "sameAs": [
+          "https://github.com/mksmvnv",
+          "https://linkedin.com/in/mksmvnv/",
+          "https://instagram.com/mksm.vnv"
+        ]
+      }
+    </script>
   </head>
   <body>
     <header id="header">
       <nav>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="assets/profile/resume.pdf" target="_blank">Resume</a>
+        <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#experience" data-i18n="navExperience">Experience</a>
+        <a href="#projects" data-i18n="navProjects">Projects</a>
+        <a class="resume-link" href="assets/profile/resume-en.pdf" target="_blank" rel="noopener noreferrer" data-i18n="navResume">Resume</a>
       </nav>
+      <div class="lang-switch" role="group" aria-label="Language" data-lang="en">
+        <span class="lang-switch-thumb" aria-hidden="true"></span>
+        <button type="button" data-lang="ru">RU</button>
+        <button type="button" data-lang="en" class="is-active" aria-pressed="true">EN</button>
+      </div>
     </header>
     <main>
       <section id="about">
         <div class="about-content">
-          <img src="assets/profile/avatar.jpg" alt="avatar" />
+          <img src="assets/profile/avatar.jpg" alt="Maksim Ivanov" />
           <div class="about-info">
             <div class="about-text">
-              <h2>Maksim Ivanov</h2>
-              <p>
-                Backend Python Developer focused on building resilient
-                asynchronous systems. Experienced in microservices architecture,
-                third-party integrations, and performance optimization.
+              <h1 data-i18n="name">Maksim Ivanov</h1>
+              <p class="about-role" data-i18n="role">Python Backend Developer</p>
+              <p data-i18n="aboutText">
+                Building asynchronous microservices, reliable API integrations,
+                and distributed systems.
               </p>
             </div>
             <div class="about-socials">
               <a
+                class="social-github"
                 href="https://github.com/mksmvnv"
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label="GitHub"
               >
-                <img src="assets/socials/github.svg" alt="github" />
+                <img src="assets/socials/github.svg" alt="" />
               </a>
               <a
+                class="social-instagram"
                 href="https://instagram.com/mksm.vnv"
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label="Instagram"
               >
-                <img src="assets/socials/instagram.svg" alt="instagram" />
+                <img src="assets/socials/instagram.svg" alt="" />
               </a>
               <a
+                class="social-linkedin"
                 href="https://linkedin.com/in/mksmvnv/"
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label="LinkedIn"
               >
-                <img src="assets/socials/linkedin.svg" alt="linkedin" />
+                <img src="assets/socials/linkedin.svg" alt="" />
               </a>
             </div>
           </div>
         </div>
       </section>
-      <section id="skills">
-        <div class="skills-content">
-          <div class="skills-info">
-            <h2>Skills</h2>
-            <p>
-              Deep expertise in application architecture and full-cycle
-              development. From system design and backend implementation to
-              production deployment — building scalable solutions from scratch.
+      <section id="experience">
+        <div class="experience-content">
+          <div class="experience-info">
+            <h2 data-i18n="experienceTitle">Experience</h2>
+            <p data-i18n="experienceText">
+              Backend development and infrastructure.
             </p>
           </div>
-          <div class="skills-grid"></div>
+          <div class="experience-block">
+            <div class="experience-list">
+              <article class="experience-item">
+                <h3>Comagic</h3>
+                <a class="experience-domain" href="https://comagic.dev" target="_blank" rel="noopener noreferrer">
+                  comagic.dev
+                  <svg viewBox="0 0 12 12" aria-hidden="true" focusable="false">
+                    <path d="M3.2 2.4h6.4v6.4M9.6 2.4 2.4 9.6" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+                <p class="experience-role" data-i18n="comagicRole">Python Backend Developer</p>
+                <p class="experience-period" data-i18n="comagicPeriod">February 2025 - Present</p>
+                <p class="experience-text" data-i18n="comagicText">
+                  Development and support of asynchronous microservices and international CRM
+                  integrations, migration of legacy systems.
+                </p>
+                <div class="experience-stack">
+                  <span>Python</span>
+                  <span>FastAPI</span>
+                  <span>asyncio</span>
+                  <span>aiohttp</span>
+                  <span>PostgreSQL</span>
+                  <span>Redis</span>
+                  <span>RabbitMQ</span>
+                  <span>REST API</span>
+                  <span>Docker</span>
+                  <span>Kubernetes</span>
+                  <span>CI/CD</span>
+                  <span>Pytest</span>
+                  <span>Grafana</span>
+                </div>
+              </article>
+              <article class="experience-item">
+                <h3>Sprinthost</h3>
+                <a class="experience-domain" href="https://sprinthost.ru" target="_blank" rel="noopener noreferrer">
+                  sprinthost.ru
+                  <svg viewBox="0 0 12 12" aria-hidden="true" focusable="false">
+                    <path d="M3.2 2.4h6.4v6.4M9.6 2.4 2.4 9.6" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+                <p class="experience-role" data-i18n="sprinthostRole">Technical Support Engineer</p>
+                <p class="experience-period" data-i18n="sprinthostPeriod">October 2022 - February 2025</p>
+                <p class="experience-text" data-i18n="sprinthostText">
+                  Linux server administration, web application troubleshooting,
+                  infrastructure monitoring, and automation with Python and Bash.
+                </p>
+                <div class="experience-stack">
+                  <span>Linux</span>
+                  <span>Bash</span>
+                  <span>Python</span>
+                  <span>Nginx</span>
+                  <span>Apache</span>
+                  <span>Zabbix</span>
+                  <span>SSH</span>
+                  <span>VDS/VPS</span>
+                </div>
+              </article>
+            </div>
+            <p class="experience-note" data-i18n="experienceNote">
+              * See my résumé for the full employment history.
+            </p>
+          </div>
         </div>
       </section>
       <section id="projects">
         <div class="projects-content">
-          <div class="projects-grid"></div>
           <div class="projects-info">
-            <h2>Projects</h2>
-            <p>
-              Building useful solutions — from personal automation tools to
-              systems that improve daily life. Practical applications with
-              real-world impact.
-            </p>
+            <h2 data-i18n="projectsTitle">Projects</h2>
+            <p data-i18n="projectsText">Personal products.</p>
           </div>
+          <div class="projects-grid"></div>
         </div>
       </section>
     </main>
     <footer>
       <div class="footer-content">
         <nav class="footer-nav">
-          <a href="#header">↑ Go back</a>
+          <a href="#header" data-i18n="backToTop">↑ Back to top</a>
         </nav>
         <div class="footer-info">
           <a href="mailto:mksmvnv@icloud.com">mksmvnv@icloud.com</a>
@@ -92,7 +189,7 @@
         </div>
       </div>
     </footer>
-    <script src="js/skills.js"></script>
-    <script src="js/projects.js"></script>
+    <script src="js/i18n.js?v=20261224"></script>
+    <script src="js/projects.js?v=20261224"></script>
   </body>
 </html>
