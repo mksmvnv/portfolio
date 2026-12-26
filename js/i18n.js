@@ -88,7 +88,7 @@ function applyLanguage(lang) {
     const text = getTranslations(nextLang);
 
     document.documentElement.lang = nextLang;
-    document.title = text.title;
+    document.title = "Portfolio";
 
     const description = document.querySelector('meta[name="description"]');
     if (description) {
