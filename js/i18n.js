@@ -15,7 +15,7 @@ const translations = {
             "Building asynchronous microservices, reliable API integrations, and distributed systems.",
         experienceTitle: "Experience",
         experienceText: "Backend development and infrastructure.",
-        experienceNote: "* See my résumé for the full employment history.",
+        experienceNote: "* See my resume for the full employment history.",
         comagicRole: "Python Backend Developer",
         comagicPeriod: "February 2025 - Present",
         comagicText:
